@@ -1,5 +1,9 @@
 import MyAccountPageInteractions from "./myAccountPage.interactions";
 
+/**
+ * Define perguntas e validações para a página Minha Conta.
+ */
+
 export default class MyAccountPageQuestions {
     private myAccountPageInteractions = new MyAccountPageInteractions;
 

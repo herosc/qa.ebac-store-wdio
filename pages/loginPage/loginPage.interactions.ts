@@ -1,5 +1,9 @@
 import LoginPageElements from "./loginPage.elements";
 
+/**
+ * Métodos para interações com os elemntos presentes na página de Login.
+ */
+
 export default class LoginPageInteractions {
     private loginPageElements = new LoginPageElements;
 

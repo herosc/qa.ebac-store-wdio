@@ -1,5 +1,9 @@
 import MyAccountPageElements from "./myAccountPage.elements";
 
+/**
+ * Métodos para interações com os elemtnos presentes na página Minha Conta.
+ */
+
 export default class MyAccountPageInteractions {
     private myAccountPageElements = new MyAccountPageElements;
 
@@ -7,6 +11,5 @@ export default class MyAccountPageInteractions {
         const welcomeMessage = await this.myAccountPageElements.textWelcomeMessage.getText();
         await this.myAccountPageElements.textWelcomeMessage.waitForDisplayed();
         return welcomeMessage;
-    }
-    
+    }  
 }
