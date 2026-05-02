@@ -1,5 +1,6 @@
 import HomePageInteractions from "./homePage.interactions";
 
-export default class HomePageQuestions extends HomePageInteractions {
+export default class HomePageQuestions {
+    private homePageInteractions = new HomePageInteractions;
     
 }

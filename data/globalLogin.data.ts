@@ -1,7 +1,6 @@
-export const ct01 ={
-    login : {
+export const loginData ={
+    ct01 : {
         email: 'ct01@test.com',
         password: 'password123456'
-    },
-    userName: 'CT01'
+    }
 }
