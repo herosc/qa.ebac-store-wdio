@@ -1,7 +1,7 @@
 import { browser } from '@wdio/globals';
 import { describe, it } from 'mocha';
 import { homePageActions, loginPageActions } from '../../utils/constants';
-import { loginData } from '../../data/globalLogin.data';
+import { ct01 } from '../../data/globalLogin.data';
 
 describe('[CT-01] - Login page', async () => {
   
@@ -9,7 +9,7 @@ describe('[CT-01] - Login page', async () => {
         await browser.url(process.env.BASE_URL);
         
         await homePageActions.openMyAccountMenu();
-        await loginPageActions.login(loginData);
+        await loginPageActions.login(ct01.login);
         await browser.pause(3000);
 
     });
