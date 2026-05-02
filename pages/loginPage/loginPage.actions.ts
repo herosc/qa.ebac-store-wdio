@@ -1,6 +1,10 @@
 import { ILoginData } from "../../interfaces/login.interface";
 import LoginPageInteractions from "./loginPage.interactions";
 
+/**
+ * Define ações para a página de Login.
+ */
+
 export default class LoginPageActions {
     private loginPageInteractions = new LoginPageInteractions;
 

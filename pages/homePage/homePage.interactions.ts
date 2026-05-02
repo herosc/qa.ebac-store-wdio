@@ -1,7 +1,7 @@
 import HomePageElements from "./homePage.elements";
 
 /**
- * Métodos para interações com os elemtnos presentes na homepage.
+ * Métodos para interações com os elemtnos presentes na Home Page.
  */
 
 export default class HomePageInteractions {
@@ -16,5 +16,4 @@ export default class HomePageInteractions {
         await this.homepageElements.textMyAccount.waitForDisplayed();
         await this.homepageElements.textMyAccount.click();
     }
-
 }

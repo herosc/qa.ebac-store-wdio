@@ -1,3 +1,8 @@
+
+/**
+ * Define elementos para a página de Login.
+ */
+
 export default class LoginPageElements {
 
     public get inputUsername() {return $('#username');}
