@@ -1,3 +1,4 @@
+import { IClothesProduct } from "../../interfaces/baseProduct.interface";
 import MyAccountPageElements from "./myAccountPage.elements";
 
 /**
@@ -12,4 +13,19 @@ export default class MyAccountPageInteractions {
         await this.myAccountPageElements.textWelcomeMessage.waitForDisplayed();
         return welcomeMessage;
     }  
+
+    public async clickBtnOpenSearch () {
+        await this.myAccountPageElements.btnOpenSearch.waitForDisplayed();
+        await this.myAccountPageElements.btnOpenSearch.click();
+    }
+
+    public async sendTextToInputSearch (productData: IClothesProduct) {
+        await this.myAccountPageElements.inputSearch.waitForDisplayed();
+        await this.myAccountPageElements.inputSearch.setValue(productData.productName);
+    }
+
+    public async clickBtnSubmitSearch () {
+        await this.myAccountPageElements.btnSubmitSearch.waitForDisplayed();
+        await this.myAccountPageElements.btnSubmitSearch.click();
+    }
 }
