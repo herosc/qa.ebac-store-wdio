@@ -12,7 +12,7 @@
             "@wdio/globals/types",
             "expect-webdriverio",
             "@wdio/mocha-framework",
-            "@wdio/visual-service"
+            "@wdio/visual-service",
         ],
         "skipLibCheck": true,
         "noEmit": true,
@@ -26,6 +26,10 @@
     },
     "include": [
         "pages",
+        "utils",
+        "tests",
+        "data",
+        "interfaces",
         "wdio.conf.ts"
     ]
 }
