@@ -8,7 +8,7 @@ export const ct02Data = {
     },
     productData: {
         productName: 'Ingrid Running Jacket',
-        productValue: 'R$84,00',
+        productValue: 'R$168,00',
         productSize: ClothesSize.MEDIUM,
         productColor: ClothesColor.RED
     },

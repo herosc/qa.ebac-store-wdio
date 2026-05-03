@@ -11,6 +11,7 @@ describe ('[CT-02] - Validate if the user can finish a purchase successfully', a
         await loginPageActions.login(ct02Data.login);
         await myAccountPageActions.searchForClothe(ct02Data.productData);
         await productPageActions.chooseProductAndAddToCart(ct02Data.productData);
+        await cartPageActions.increaseProductQuantity()
         await cartPageActions.confirmPurchase();
         await checkoutPageActions.placeOrderAndCheckout();
         await orderPageQuestions.isTheOrderSuccessMessageCorrect(ct02Data.expect.message);
