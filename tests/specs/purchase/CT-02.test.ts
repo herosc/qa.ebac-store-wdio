@@ -1,5 +1,5 @@
 import { describe, it } from "mocha";
-import { cartPageActions, checkoutPageActions, homePageActions, loginPageActions, myAccountPageActions, productPageActions } from "../../../utils/constants";
+import { cartPageActions, checkoutPageActions, homePageActions, loginPageActions, myAccountPageActions, orderPageQuestions, productPageActions } from "../../../utils/constants";
 import { ct02Data } from "../../../data/purchase/purchase.data";
 
 describe ('[CT-02] - Validate if the user can finish a purchase successfully', async () => {
@@ -13,6 +13,8 @@ describe ('[CT-02] - Validate if the user can finish a purchase successfully', a
         await productPageActions.chooseProductAndAddToCart(ct02Data.productData);
         await cartPageActions.confirmPurchase();
         await checkoutPageActions.placeOrderAndCheckout();
-
+        await orderPageQuestions.isTheOrderSuccessMessageCorrect(ct02Data.expect.message);
+        await orderPageQuestions.isThePaymentMethodCorrect(ct02Data.expect.paymentMethod);
+        await orderPageQuestions.isThePurchaseInformationCorrect(ct02Data.productData);
     });
 })

@@ -11,5 +11,9 @@ export const ct02Data = {
         productValue: 'R$84,00',
         productSize: ClothesSize.MEDIUM,
         productColor: ClothesColor.RED
+    },
+    expect: {
+        message: 'Obrigado. Seu pedido foi recebido.',
+        paymentMethod: 'Pagamento na entrega',
     }
 }
