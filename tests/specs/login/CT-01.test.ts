@@ -1,7 +1,8 @@
 import { browser } from '@wdio/globals';
 import { describe, it } from 'mocha';
-import { homePageActions, loginPageActions, myAccountPageQuestions } from '../../utils/constants';
-import { ct01Data } from '../../data/myAccountPage/myAccountPage.data';
+import { ct01Data } from '../../../data/myAccountPage/myAccountPage.data';
+import { homePageActions, loginPageActions, myAccountPageQuestions } from '../../../utils/constants';
+
 
 describe('[CT-01] - User should be able to Log in and view their Welcome message', async () => {
   

@@ -30,6 +30,7 @@
         "tests",
         "data",
         "interfaces",
-        "wdio.conf.ts"
+        "wdio.conf.ts",
+        "enums"
     ]
 }
