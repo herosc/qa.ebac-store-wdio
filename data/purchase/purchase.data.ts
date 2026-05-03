@@ -6,9 +6,9 @@ export const ct02Data = {
         email: loginData.ct02.email,
         password: loginData.ct02.password
     },
-    expect: {
+    productData: {
         productName: 'Ingrid Running Jacket',
-        productPrice: 'R$84,00',
+        productValue: 'R$84,00',
         productSize: ClothesSize.MEDIUM,
         productColor: ClothesColor.RED
     }
