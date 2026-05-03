@@ -6,4 +6,8 @@ export default class CartPageActions {
     public async confirmPurchase(){
         await this.cartPageInteractions.clickButtonCompletePurchase();
     }
+
+    public async increaseProductQuantity(){
+        await this.cartPageInteractions.clickButtonQuantityPlus();
+    }
 }
